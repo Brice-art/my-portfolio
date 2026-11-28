@@ -1,20 +1,12 @@
 import { Link } from "react-router-dom";
 import { ArrowRight } from "../components/Icons.jsx";
 import PageHeader from "../components/PageHeader.jsx";
-import { skills } from "../content.js";
 
 const FACTS = [
   { label: "Location", value: "Kigali, Rwanda · Previously Tokyo, Japan" },
   { label: "Education", value: "Associate's degree in Civil Engineering, Japan" },
   { label: "Languages", value: "English, Japanese, Kinyarwanda" },
   { label: "Focus", value: "Laravel, React, APIs, databases, backend architecture" },
-];
-
-const EXPERIENCE = [
-  { year: "2026", title: "Full-stack developer", text: "Maintained and improved a client's production Laravel booking platform on Laravel Cloud." },
-  { year: "2025", title: "MERN applications", text: "Built full-stack apps with JWT auth, REST APIs, and MongoDB." },
-  { year: "2025", title: "Browser extensions", text: "Automated a real work workflow with a Chrome extension and Google Calendar OAuth." },
-  { year: "2024", title: "Started full-stack development", text: "Began building web applications after a background in civil engineering." },
 ];
 
 export default function About() {
@@ -43,9 +35,9 @@ export default function About() {
               <Link to="/projects" className="btn-primary">
                 See my work <ArrowRight />
               </Link>
-              <a href="/Brice-Resume.pdf" target="_blank" rel="noreferrer" className="btn-outline">
-                View resume
-              </a>
+              <Link to="/hire" className="btn-outline">
+                Stack, resume & experience <ArrowRight />
+              </Link>
             </div>
           </div>
 
@@ -63,41 +55,14 @@ export default function About() {
       </section>
 
       <section className="border-t border-line py-16">
-        <div className="container-page">
-          <p className="eyebrow mb-3">Toolkit</p>
-          <h2 className="section-title mb-10">Technologies I use.</h2>
-          <div className="grid gap-4 md:grid-cols-3">
-            {skills.map(({ title, items }) => (
-              <div key={title} className="card p-6">
-                <h3 className="text-lg font-semibold">{title}</h3>
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {items.map((item) => (
-                    <span key={item} className="tag">
-                      {item}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            ))}
+        <div className="container-page flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h2 className="section-title">Looking for the details?</h2>
+            <p className="body-text mt-2">My stack, resume, and recent experience are all on one page.</p>
           </div>
-        </div>
-      </section>
-
-      <section className="border-t border-line py-16">
-        <div className="container-page">
-          <p className="eyebrow mb-3">Experience</p>
-          <h2 className="section-title mb-8">Recent chapters.</h2>
-          <div className="divide-y divide-line">
-            {EXPERIENCE.map(({ year, title, text }) => (
-              <div key={`${year}-${title}`} className="grid gap-2 py-5 sm:grid-cols-[5rem_1fr]">
-                <span className="text-sm font-semibold text-accent">{year}</span>
-                <div>
-                  <h3 className="font-semibold text-paper">{title}</h3>
-                  <p className="mt-1 text-sm leading-6 text-muted">{text}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <Link to="/hire" className="btn-primary">
+            Hire me <ArrowRight />
+          </Link>
         </div>
       </section>
     </>
