@@ -49,6 +49,13 @@ export const skills = [
   },
 ];
 
+export const experience = [
+  { year: "2026", title: "Full-stack developer", text: "Maintained and improved a client's production Laravel booking platform on Laravel Cloud." },
+  { year: "2025", title: "MERN applications", text: "Built full-stack apps with JWT auth, REST APIs, and MongoDB." },
+  { year: "2025", title: "Browser extensions", text: "Automated a real work workflow with a Chrome extension and Google Calendar OAuth." },
+  { year: "2024", title: "Started full-stack development", text: "Began building web applications after a background in civil engineering." },
+];
+
 export const socials = [
   { label: "GitHub", href: "https://github.com/Brice-art" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/briceali/" },

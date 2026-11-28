@@ -29,7 +29,10 @@ body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
+  /* Shared backdrop for every page; fixed keeps the gradient identical on long pages. */
   background-color: var(--color-ink);
+  background-image: radial-gradient(ellipse at 80% 70%, var(--color-surface-raised) 0%, var(--color-ink) 70%);
+  background-attachment: fixed;
   color: var(--color-paper);
 }
 
